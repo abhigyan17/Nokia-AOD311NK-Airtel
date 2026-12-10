@@ -34,6 +34,10 @@ Versioned builds are under [**Releases**](https://github.com/abhigyan17/Nokia-AO
 6. Wait until the tool finishes.
 7. Open `https://<device-ip>/web_whw/` and **hard-refresh** (**Ctrl+F5**) for the Nokia UI.
 
+### Nokia Web UI (expected result)
+
+![Nokia AOD311NK Web UI overview](https://github.com/abhigyan17/Nokia-AOD311NK-Airtel/releases/download/v2.0.0/nokia-web-ui.png)
+
 ---
 
 ## One command (recommended)
